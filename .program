@@ -1,0 +1,5 @@
+name: probe
+version: 0.1.0
+author: @spacemany2k38
+description: Check whether TCP ports are open, closed, or filtered
+type: cli-tool
